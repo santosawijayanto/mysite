@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Formulir Pendaftaran</title>
+</head>
+<body>
+<h2 align="center">FORMULIR PENDAFTARAN</h2>
+
+<form method="post" action="latihan01.html">
+<table align="center" border="0" cellspacing="10" bgcolor="pink">
+	<tr>
+		<td>NIM</td>
+		<td>
+			<input type="number" name="nim" size="20" placeholder="isikan NIM" required>
+		</td>
+	</tr>
+	<tr>
+		<td>Nama</td>
+		<td>
+			<input type="text" name="nama" size="50" placeholder="isikan Nama Anda" required>
+		</td>
+	</tr>
+	<tr>
+		<td>Password</td>
+		<td>
+			<input type="password" name="nama" size="20" placeholder="masukan Password anda" required>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top">Alamat</td>
+		<td>
+			<textarea name="alamat" cols="30" rows="5"placeholder="masukan Alamat anda" required></textarea>
+		</td>
+	</tr>
+	<tr>
+		<td>Kota</td>
+		<td>
+			<select name="kota">
+				<option>--Pilih Kota--</option>
+				<option>Ciledug</option>
+				<option>Ciputat</option>
+				<option>Ciseeng</option>
+				<option>Cipadu</option>
+				<option>Cibaduyut</option>
+			</select>
+		</td>
+	</tr>
+	<tr>
+		<td>Jenis Kelamin</td>
+		<td>
+			<input type="radio" name="jk" value="Laki-Laki">Laki-Laki
+			<input type="radio" name="jk" value="Perempuan">Perempuan
+		</td>
+	</tr>
+	<tr>
+		<td>Tanggal Lahir</td>
+		<td>
+			<input type="date" name="tgl" required>
+		</td>
+	</tr>
+	<tr>
+		<td>Jurusan</td>
+		<td>
+			<select name="jrs" size="3">
+				<option>Sistem Informasi</option>
+				<option>Arsitek</option>
+				<option>Mesin</option>
+				<option>Elektro</option>
+				<option>Manajemen</option>
+			</select>
+		</td>
+	</tr>
+	<tr>
+		<td>Hobby</td>
+		<td>
+			<input type="checkbox" name="hobby" value="Mancing">Mancing <br>
+			<input type="checkbox" name="hobby" value="Makan">Makan
+			<input type="checkbox" name="hobby" value="Tidur">Tidur
+		</td>
+	</tr>
+	<tr>
+		<td>Upload File</td>
+		<td>
+			<input type="file" name="file" required>
+		</td>
+	</tr>
+	<tr>
+		<td colspan="2" >
+			<input type="submit" name="submit" value="KIRIM">
+			<input type="reset" name="reset" value="Batal">
+		</td>
+	</tr>
+</table>
+</form>
+
+
+</body>
+</html>

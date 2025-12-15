@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Belajar Dasar Javascript</title>
+	<script>
+		window.alert("Selamat Datang di Website Saya");
+	</script>
+</head>
+<body>
+	<script>
+		document.write("<font color='red'><b>Selamat Datang Di UNPAM</b></font><br>");
+		var namaSaya = "Rannu Kusumayuda";
+		var kota = "Jakarta";
+		var umur = 17;
+
+		//cara 1
+		document.write(namaSaya);
+		document.write("<br>");
+		document.write(kota);
+		document.write("<br>");
+		//cara 2
+		document.write("Nama Saya :"+namaSaya+"<br> Kota :"+kota); 
+
+		if (umur>=17) {
+			document.write("<br>Umur Anda "+ umur +" tahun diperbolehkan membuat KTP<br>");
+				window.alert("Anda sudah bisa membuat KTP");
+		}else{
+			document.write("<br>Umur Anda "+ umur +" tahun belum diperbolehkan membuat KTP<br>");
+		}
+
+		var jurusan = prompt("Nama Jurusan anda ?","");
+
+		document.write("Jurusan saya adalah "+jurusan);
+
+
+	</script>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Date pada Javascript</title>
+</head>
+<body>
+	<script>
+		var waktu = new Date();
+		document.write(waktu);
+		document.write("<br>=== penentuan Jam ===<br>");
+		var jam = waktu.getHours();
+		var menit = waktu.getMinutes();
+		document.write(jam+":");
+		document.write(menit);
+
+		document.write("<br>=== Ucapan Salam ===<br>");
+
+		if (jam <=9) {
+			document.write("Selamat Pagi Honey");
+		}else if (jam<=14) {
+			document.write("Selamat Siang Sayang");
+		}else if (jam<=18) {
+			document.write("Selamat Sore Sayang");
+		}else{
+			document.write("Selamat bobo");
+		}
+
+		document.write("<br>=== Nama Hari ===<br>");
+		var hari = waktu.getDay();
+		var namaHari = new Array("minggu","Senin","Selasa","Rabu");
+		//cara memanggil array index dimulai 0
+		document.write(namaHari[2]);  // rabu
+
+		document.write("<br>=== Nama Hari ===<br>");
+		document.write(namaHari[hari]);
+
+		document.write("<br>=== Nama Bulan ===<br>");
+		var bln = waktu.getMonth();
+		var namaBln = new Array("J","F","M","A","M","J","J","A","S","O","N","Desember");
+			document.write(namaBln[bln]);
+
+		var tgl = waktu.getDate();
+		var tahun = waktu.getFullYear();
+		document.write(", "+tgl+" "+tahun);
+	</script>
+
+</body>
+</html>
